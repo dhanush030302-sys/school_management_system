@@ -327,6 +327,7 @@
                     return;
                 }
 
+                
                 attendanceDataInput.value = JSON.stringify(attendanceData);
                 console.log('Attendance data being sent:', attendanceData);
 
