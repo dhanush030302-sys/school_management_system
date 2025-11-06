@@ -286,6 +286,7 @@
         font-size: 1.1rem;
     }
     
+    
     .btn-primary:hover {
         background: linear-gradient(135deg, #0a58ca 0%, #084298 100%);
         transform: translateY(-1px);
